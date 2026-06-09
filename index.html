@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SchemeConnect</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2>SchemeConnect</h2>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Find Government Schemes for You</h1>
+  <p>Simple step-by-step eligibility check</p>
+</section>
+
+<!-- ================= ELIGIBILITY ================= -->
+<section class="eligibility">
+
+  <div class="eligibility-card">
+
+    <!-- STEP 1: STATE -->
+    <div class="step step-1">
+      <h3>Select Your State</h3>
+
+      <select class="state-select">
+        <option>-- Select State --</option>
+        <option>Delhi</option>
+        <option>Maharashtra</option>
+        <option>Uttar Pradesh</option>
+      </select>
+
+      <button onclick="nextStep()">Next →</button>
+    </div>
+
+    <!-- STEP 2: GENDER -->
+    <div class="step step-2" style="display:none;">
+      <h3>Select Your Gender</h3>
+
+      <div class="gender-box">
+        <div class="gender">Male</div>
+        <div class="gender">Female</div>
+        <div class="gender">Other</div>
+      </div>
+
+      <button onclick="nextStep()">Next →</button>
+    </div>
+
+    <!-- STEP 3: CATEGORY -->
+    <div class="step step-3" style="display:none;">
+      <h3>You belong to...</h3>
+
+      <div class="category-box">
+        <div class="category active">General</div>
+        <div class="category">OBC</div>
+        <div class="category">SC</div>
+        <div class="category">ST</div>
+      </div>
+
+      <button onclick="nextStep()">Next →</button>
+    </div>
+
+    <!-- STEP 4: FINAL -->
+    <div class="step step-4" style="display:none;">
+      <h3>🎉 Done!</h3>
+      <p>Now we will show your schemes</p>
+
+      <button onclick="showSchemes()">See Results</button>
+    </div>
+
+  </div>
+
+</section>
+<div id="loader" style="display:none; text-align:center; margin-top:20px;">
+  <div class="spinner"></div>
+  <p>Loading schemes...</p>
+</div>
+<!-- ================= RESULT SECTION ================= -->
+<section id="result-section" style="display:none;">
+  <h2>🎯 Recommended Schemes</h2>
+  <div id="result-box"></div>
+</section>
+
+</body>
+</html>
